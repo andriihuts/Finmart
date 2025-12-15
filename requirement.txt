@@ -1,0 +1,33 @@
+Hello Andrii, thanks for you interest to this listing. Here is detailed technical task, please check and advise the price and approximate time frame when it can be done. Feel free to ask any questions.
+
+
+
+Figma design:
+https://www.figma.com/design/5eOylrF03fXIaA77JTDoZB/Finmart?node-id=0-1&t=nisqDsnBJYx8J8CW-1
+
+
+
+Database Requirements:
+1. Main Product Data: Utilize the structured data from the provided Google Spreadsheet to populate product listings on the website. Access the data - https://docs.google.com/spreadsheets/d/1QNcV9mi1_kAd4tdjI7ihWkU42Z3okCy6ZLiYt7G1Ilk/edit?usp=sharing
+2. Notes:Implement an additional database functionality for floating ‘info’ icons that display additional comments on product characteristics - https://prnt.sc/zXSrhZ1FncU7 This feature should be dynamically loaded and displayed only when there is relevant data for a specific product and its characteristic. Also, this should not impact the main page’s loading speed.
+
+
+
+Functional Requirements:
+1. Secure Site Link Buttons: • Develop buttons for linking to external sites, modeled after the approach used on https://www.ratehub.ca/credit-cards . These buttons should hide the URL from both the user and web crawlers until the button is clicked, preventing direct access without user interaction. https://prnt.sc/4nZkaYHhF1VH
+2. Language Toggle: • Implement a language toggle feature to switch content between English and French. Determine the most efficient method between using an automatic translation button or providing manual entries for both languages via the admin panel.
+
+
+
+Admin Panel Configuration:
+1. Data Management: • Facilitate the addition and editing of credit card data within the admin panel. Clearly separate mandatory fields from optional fields, with optional fields configured to remain hidden unless filled.
+2. Visibility Control: • Incorporate functionality to selectively hide credit card listings from the public view without deleting them from the database.
+3. News Functionality: Assess and integrate functionality for creating and publishing informational/news, plain info pages through the admin panel.
+
+
+
+Setup and Configuration (will be provided upon start):
+
+1. Server Setup: Establish and configure the server infrastructure required for hosting the application.
+2. Domain Configuration: Set up and link the domain to the hosted application.
+3. GitHub Integration: Set up and integrate GitHub for version control.
